@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Brian Gitonga | Tech Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Brian Gitonga</h1>
+    <p>Data Engineering | Cyber Security | Software Development</p>
+    <button onclick="toggleTheme()">🌙 Toggle Mode</button>
+  </header>
+
+  <section class="hero">
+    <h2>Hello, I'm Brian 👋</h2>
+    <p>
+      I am passionate about leveraging technology to solve real-world problems
+      and eager to contribute my skills in data engineering, cyber security,
+      and software development to innovative projects.
+    </p>
+    <a href="cv.pdf" download class="btn">📄 Download CV</a>
+  </section>
+
+  <section>
+    <h2>About Me</h2>
+    <p>
+      I am a tech enthusiast trained through ALX in Data Engineering and Cyber Security.
+      I enjoy building web-based solutions, working with data, and continuously improving
+      my skills through hands-on projects.
+    </p>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <ul class="skills">
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>JavaScript</li>
+      <li>Python</li>
+      <li>SQL</li>
+      <li>Git & GitHub</li>
+      <li>Data Engineering Fundamentals</li>
+      <li>Cyber Security Fundamentals</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Services</h2>
+    <ul>
+      <li>Web Development (HTML, CSS, JavaScript)</li>
+      <li>Data Collection & Handling</li>
+      <li>Basic Data Analysis (Python & SQL)</li>
+      <li>Cyber Security Best Practices</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Projects</h2>
+
+    <div class="project">
+      <h3>Calculator Web App</h3>
+      <p>
+        A responsive calculator built using HTML, CSS, and JavaScript,
+        demonstrating clean UI design and interactive logic.
+      </p>
+      <a href="https://github.com/brian-gitonga-cybe" target="_blank">View on GitHub</a>
+    </div>
+
+    <div class="project">
+      <h3>Questionnaire Web App</h3>
+      <p>
+        A web-based questionnaire system built using HTML, CSS, and JavaScript
+        to collect and manage user responses efficiently.
+      </p>
+      <a href="https://github.com/brian-gitonga-cybe" target="_blank">View on GitHub</a>
+    </div>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <p>📍 Thika, Kenya</p>
+    <p>📞 0700700109</p>
+    <p>📧 briangitonga394@gmail.com</p>
+    <p>
+      <a href="https://www.linkedin.com/in/brian-gitonga-882a5a329" target="_blank">LinkedIn</a> |
+      <a href="https://github.com/brian-gitonga-cybe" target="_blank">GitHub</a>
+    </p>
+  </section>
+
+  <footer>
+    <p>© 2025 Brian Gitonga</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
